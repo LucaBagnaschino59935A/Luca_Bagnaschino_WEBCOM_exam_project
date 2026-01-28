@@ -1,0 +1,172 @@
+:root {
+    --bg: #050505;
+    --neon: #00ffff;
+    --text: #ffffff;
+    --font-rock: 'Rock Salt', cursive;
+    --font-main: 'Outfit', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--bg);
+    color: var(--text);
+    overflow: hidden;
+    height: 100vh;
+}
+
+.deck {
+    display: flex;
+    height: 100vh;
+    transition: transform 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.slide {
+    flex: 0 0 100vw;
+    height: 100vh;
+    padding: 0 8vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slide-content {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+    max-width: 1300px;
+    width: 100%;
+}
+
+.text-side { flex: 1; }
+.image-side { flex: 1.2; }
+
+.neon-text {
+    font-family: var(--font-rock);
+    color: var(--neon);
+    font-size: 4rem;
+    text-shadow: 0 0 15px var(--neon);
+}
+
+.neon-text-small {
+    font-family: var(--font-rock);
+    color: var(--neon);
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    text-shadow: 0 0 10px var(--neon);
+}
+
+p {
+    font-size: 1.4rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+ul { list-style: none; }
+
+li {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    padding-left: 35px;
+    position: relative;
+}
+
+li::before {
+    content: "🎸";
+    position: absolute;
+    left: 0;
+    color: var(--neon);
+}
+
+.cyan {
+    color: var(--neon);
+    font-weight: 600;
+}
+
+.author {
+    font-size: 1.4rem;
+    opacity: 0.7;
+}
+
+img {
+    width: 100%;
+    max-height: 80vh;
+    object-fit: contain;
+    border: 3px solid var(--neon);
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0,255,255,0.2);
+}
+
+.controls {
+    position: fixed;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 30px;
+}
+
+.controls button {
+    width: 60px;
+    height: 60px;
+    background: rgba(0,255,255,0.1);
+    border: 2px solid var(--neon);
+    color: var(--neon);
+    font-size: 2rem;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.controls button:hover {
+    background: var(--neon);
+    color: #000;
+}
+
+.thankyou-slide {
+    background-color: #000;
+}
+
+.thankyou-content {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.thankyou-content .neon-text {
+    margin-top: 100px;
+    text-align: center;
+    font-size: 3.7rem;
+}
+
+.thankyou-row {
+    margin-top: auto;
+    padding: 0 80px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.logo-end {
+    width: 280px;
+    height: auto;
+    object-fit: contain;
+}
+
+.end-video {
+    width: 320px;
+    height: auto;
+    object-fit: cover;
+}
+
+.logo-end,
+.end-video {
+    border: none;
+    outline: none;
+    box-shadow: none;
+    background: none;
+}

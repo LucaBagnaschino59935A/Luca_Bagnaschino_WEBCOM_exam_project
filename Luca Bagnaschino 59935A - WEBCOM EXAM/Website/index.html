@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOGS - Just Ordinary Group Stuff</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Rock+Salt&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="cookie-banner" id="cookieBanner">
+        <p>
+            This website may use third-party services (Spotify, YouTube, Instagram etc.)
+            that could set cookies.
+        </p>
+        <button onclick="acceptCookies()">Accept</button>
+    </div>
+
+    <header>
+        <div class="overlay"></div>
+        <h1 id="title">JOGS</h1>
+        <p id="subtitle"><b>Just Ordinary Group Stuff</b></p>
+    </header>
+
+    <nav>
+        <button class="tab-btn active" data-tab="chi-siamo">About us</button>
+        <button class="tab-btn" data-tab="concerti">Concerts</button>
+        <button class="tab-btn" data-tab="merch">Merch</button>
+        <button class="tab-btn" data-tab="music">Our Music</button>
+        <button class="tab-btn" data-tab="galleria">Gallery</button>
+    </nav>
+
+    <main>
+        <section id="chi-siamo" class="tab-content active">
+            <h2>About us</h2>
+            <p>What do you get by putting together five guys with a passion for rock music? Just Ordinary Group Stuff.</p>
+            <p>Formed in 2020, the band is here to prove they’re in fact not ordinary at all: the different musical influences of each member lead to the creation of songs which contain many shades of different genres and are affected by the contemporary and dynamic nature of their home city, Milan.</p>
+            <p>The band consists of vocalist Margherita Mischi, lead guitarist Simone Gattoni, rhythm guitarist Luca Bagnaschino, bassist Federico Mango, and drummer Matteo Borlacchi.</p>
+
+            <div class="members">
+                <div class="member">
+                    <a href="https://www.instagram.com/easily._.amused/" target="_blank">
+                        <img src="images/Foto_Gatto.jpg" alt="Simone Gattoni">
+                    </a>
+                    <h3>Simone Gattoni</h3>
+                    <p>Lead guitarist</p>
+                </div>
+                <div class="member">
+                    <a href="https://www.instagram.com/lucabagnaschino/" target="_blank">
+                        <img src="images/Foto_Luke.jpg" alt="Luca Bagnaschino">
+                    </a>
+                    <h3>Luca Bagnaschino</h3>
+                    <p>Rhythm guitarist</p>
+                </div>
+                <div class="member">
+                    <a href="https://www.instagram.com/_fedemango_/" target="_blank">
+                        <img src="images/Foto_Fede.jpeg" alt="Federico Mango">
+                    </a>
+                    <h3>Federico Mango</h3>
+                    <p>Bassist</p>
+                </div>
+                <div class="member">
+                    <a href="https://www.instagram.com/borlacchi/" target="_blank">
+                        <img src="images/Foto_Borla.jpg" alt="Matteo Borlacchi">
+                    </a>
+                    <h3>Matteo Borlacchi</h3>
+                    <p>Drummer</p>
+                </div>
+                <div class="member">
+                    <a href="https://www.instagram.com/margarita.al.whisky/" target="_blank">
+                        <img src="images/Foto_Marghe.jpg" alt="Margherita Mischi">
+                    </a>
+                    <h3>Margherita Mischi</h3>
+                    <p>Vocalist</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="concerti" class="tab-content">
+            <h2>Concerts</h2>
+
+            <a href="https://www.rocknrollclub.it/" target="_blank" class="concert-link">
+                <div class="single">
+                    <h3>February 28th, 2025 - Rock'n'Roll Milano</h3>
+                    <img src="images/Concerto_RockNRollMilano.jpeg" alt="Concerto Rock'n'Roll">
+                    <p class="address">📍 Via Bruschetti 11 - Milano<br>
+                        ⏰ Show starts: 9 p.m. 💰 Ticket price: Free
+                    </p>
+                </div>
+            </a>
+
+            <a href="https://www.q-hub.it/" target="_blank" class="concert-link">
+                <div class="single">
+                    <h3>February 22nd, 2026 – Q-HUB Milano</h3>
+                    <img src="images/Concerto_QHUB.jpeg" alt="Concerto Q-HUB">
+                    <p class="address">📍 Via Mecenate 76B/31 - Milano MI<br>
+                        ⏰ Show starts: 10 p.m. 💰 Ticket price: 10€
+                    </p>
+                </div>
+            </a>
+
+            <a href="https://cafe.hardrock.com/milan/it/" target="_blank" class="concert-link">
+                <div class="single">
+                    <h3>March, date TBD - Hard Rock Cafè</h3>
+                    <img src="images/Concerto_HardRockCafè.JPG" alt="Concerto Hard Rock Cafè">
+                    <p class="address">📍 Via Dante 5 - Milano<br>
+                        ⏰ TBD 💰 Ticket price: Free
+                    </p>
+                </div>
+            </a>
+        </section>
+
+        <section id="merch" class="tab-content">
+            <h2>Merch</h2>
+            <p class="coming-soon">Coming Soon!!!</p>
+
+            <div class="merch-items">
+                <div class="merch-item">
+                    <img src="images/TShirt.PNG" alt="JOGS Official T-Shirt">
+                    <p>JOGS Official T-Shirt</p>
+                </div>
+
+                <div class="merch-item">
+                    <img src="images/Cap.PNG" alt="JOGS Official Cap">
+                    <p>JOGS Official Cap</p>
+                </div>
+
+                <div class="merch-item">
+                    <img src="images/Sticker.PNG" alt="JOGS Official Stickers">
+                    <p>JOGS Official Stickers</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="music" class="tab-content">
+            <h2>Our Music</h2>
+
+            <div class="single">
+                <h3>Decisions</h3>
+                <p>A powerful rock track that mixes modern vibes with classic energy — the sound that defines JOGS.</p>
+                <img src="images/Copertina_Decisions.png" alt="Single 1 Cover">
+                <p class="listen">
+                    Listen to it now on
+                    <a href="https://open.spotify.com/intl-it/track/6L52iW2ShQGJ9amqtSd2Bg?si=0591acce17b841d0" target="_blank">Spotify</a>,
+                    <a href="https://music.apple.com/it/album/decisions-single/1725746868" target="_blank">Apple Music</a>,
+                    <a href="https://youtu.be/B7zqXTvb3W0?si=Ap69bMTnMjK1B4Ur" target="_blank">YouTube</a>
+                    and every other streaming platform.
+                </p>
+            </div>
+
+            <div class="single">
+                <h3>Shining Hill (Where is my paradise?)</h3>
+                <p>Explosive riffs and deep lyrics — a song that captures the raw intensity and emotion of the band.</p>
+                <img src="images/Copertina_ShiningHill.png" alt="Single 2 Cover">
+                <p class="listen">
+                    Listen to it now on
+                    <a href="https://open.spotify.com/intl-it/track/7dw8Papn9fH3EzRVuZ7SWD?si=00de207f48a543af" target="_blank">Spotify</a>,
+                    <a href="https://music.apple.com/it/album/shining-hill-where-is-my-paradise-single/1756339833" target="_blank">Apple Music</a>,
+                    <a href="https://youtu.be/KlUOYqlkL-k?si=xre3uKB5wqViyoZ8" target="_blank">YouTube</a>
+                    and every other streaming platform.
+                </p>
+            </div>
+
+            <div class="single">
+                <h3>Momentum</h3>
+                <p>A gritty and emotional track that blends distorted guitars with introspective lyrics.</p>
+                <img src="images/Copertina_Momentum.png" alt="Single 3 Cover">
+                <p class="listen">
+                    Available from February 20th on
+                    <a href="https://spotify.link/NODI7FQiHXb" target="_blank">Spotify</a>,
+                    <a href="https://music.apple.com/it/artist/jogs/1725551430" target="_blank">Apple Music</a>,
+                    <a href="#https://youtube.com/@jogsband?si=i8PMwKGzVL3J3Igs" target="_blank">YouTube</a>
+                    and every other streaming platform.
+                </p>
+            </div>
+        </section>
+
+        <section id="galleria" class="tab-content">
+            <h2>Gallery</h2>
+            <div class="gallery">
+                <img src="images/image1.jpg" alt="Live 1">
+                <img src="images/image2.jpg" alt="Live 2">
+                <img src="images/image3.jpg" alt="Live 3">
+                <img src="images/image4.jpg" alt="Live 4">
+                <img src="images/image5.jpg" alt="Live 5">
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p class="contact-mail">
+            Booking & Info:<br>
+            <a href="mailto:justordinarygroupstuff@gmail.com">justordinarygroupstuff@gmail.com</a>
+        </p>
+    
+        <p>Follow us on social media:</p>
+        <a href="https://www.instagram.com/jogsband/" target="_blank">Instagram</a>
+        <a href="https://www.tiktok.com/@jogsband?_t=ZN-90mquMS1Thj&_r=1" target="_blank">TikTok</a>
+        <a href="https://spotify.link/NODI7FQiHXb">Spotify</a>
+        <a href="https://youtube.com/@jogsband?si=i8PMwKGzVL3J3Igs" target="_blank">YouTube</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
